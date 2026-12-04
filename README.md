@@ -15,7 +15,7 @@
 <h3 align="left">About Me</h3>
 
 <p align="left">
-I’m a Principal Solutions Architect and full-stack engineer with 12+ years of experience designing and building scalable, data-driven applications that solve real business problems.
+I’m a Principal Solutions Architect and full-stack engineer with 13+ years of experience designing and building scalable, data-driven applications that solve real business problems.
 
 My background spans SaaS platforms, analytics systems, customer-experience tooling, and enterprise integrations. I specialize in React, TypeScript, Node.js, API design, and modern cloud architectures, with a strong focus on performance, usability, and security.
 
